@@ -18,7 +18,7 @@ jobs:
     name: Lint / Typecheck / Test
     runs-on: ubuntu-26.04
     container:
-      image: node:24.22.1-trixie@sha256:016f604a11c4c725f0a4c62e29ff11adab153d297bf97046c9bf2ddb9f1011d3
+      image: node:24.24.0-trixie@sha256:a9ccfa0a937cdfbe4d6ffe4ed62802b88bdb2fcaf3d4ab7ac300e6d3f006c70d
       options: --user 1001
     timeout-minutes: 10
     steps:
